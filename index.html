@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Library Management System</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <section id="books">
+        <h2>Available Books</h2>
+
+        <select id="filter">
+            <option value="all">All Genres</option>
+            <option value="Horror">Horror</option>
+            <option value="Fantasy">Fantasy</option>
+            <option value="Sci-Fi">Sci-Fi</option>
+            <option value="Romance">Romance</option>
+            <option value="Mystery">Mystery</option>
+        </select>
+
+        <div id="bookContainer" class="book-container"></div>
+    </section>
+
+    <dialog id="borrowPopup">
+        <h2>Borrow Book</h2>
+
+        <p id="selectedBook"></p>
+
+        <form id="borrowForm">
+
+            <label>Full Name:</label>
+            <input type="text" required>
+
+            <label>Phone Number:</label>
+            <input type="tel" required>
+
+            <label>Borrow Date:</label>
+            <input type="date" id="borrowDate" required>
+
+            <label>Return Date:</label>
+            <input type="date" id="returnDate" required>
+
+            <button type="submit">Confirm</button>
+            <button type="button" id="closePopup">Cancel</button>
+
+        </form>
+    </dialog>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+    

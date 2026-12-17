@@ -1,0 +1,38 @@
+
+[
+    {
+        "id": 1,
+        "title": "The Silent Patient",
+        "author": "Alex Michaelides",
+        "genre": "Mystery",
+        "image": "https://covers.openlibrary.org/b/isbn/9781250301697-L.jpg"
+    },
+    {
+        "id": 2,
+        "title": "Harry Potter",
+        "author": "J.K. Rowling",
+        "genre": "Fantasy",
+        "image": "https://covers.openlibrary.org/b/isbn/9780590353427-L.jpg"
+    },
+    {
+        "id": 3,
+        "title": "The Shining",
+        "author": "Stephen King",
+        "genre": "Horror",
+        "image": "https://covers.openlibrary.org/b/isbn/9780307743657-L.jpg"
+    },
+    {
+        "id": 4,
+        "title": "Dune",
+        "author": "Frank Herbert",
+        "genre": "Sci-Fi",
+        "image": "https://covers.openlibrary.org/b/isbn/9780441172719-L.jpg"
+    },
+    {
+        "id": 5,
+        "title": "The Notebook",
+        "author": "Nicholas Sparks",
+        "genre": "Romance",
+        "image": "https://covers.openlibrary.org/b/isbn/9780446605236-L.jpg"
+    }
+]
